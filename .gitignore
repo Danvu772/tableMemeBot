@@ -1,0 +1,56 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Python logs
+*.log
+
+# --- Docker ---
+*.dockerignore
+Dockerfile*
+compose.override.yaml
+compose.yaml
+
+# --- Env / secrets ---
+.env
+secrets.*
+*.key
+*.pem
+
+# --- IDE / Editor files ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.DS_Store
+*.classpath
+*.project
+*.settings/
+*.tmp
+*.log
+
+# --- MacOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- Build artifacts / cache ---
+*.egg-info/
+*.egg
+dist/
+build/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Generated files ---
+generated_memes/

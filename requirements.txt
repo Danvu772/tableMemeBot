@@ -1,0 +1,5 @@
+pillow==11.2.1
+requests==2.32.3
+discord.py==2.5.2
+bs4==0.0.2
+python-dotenv==1.2.1
